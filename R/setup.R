@@ -93,7 +93,7 @@ list_universes <- function(){
 
 # Ignore these orgs
 skiplist <- c('bioconductor-source', 'ropenscilabs', 'ropensci-archive', 'r-universe', 'r-universe-org', 'actions')
-testusers <- c("test", 'actions', 'cran', 'bioc', 'bioc-release', 'r-multiverse', 'r-multiverse-staging', 'ropensci-champions', 'cranhaven')
+testusers <- c("test", 'actions', 'cran', 'bioc', 'bioc-release', 'r-multiverse', 'r-multiverse-staging', 'ropensci-champions', 'cranhaven', 'builder')
 
 #' @export
 #' @rdname setup_universes
