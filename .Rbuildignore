@@ -4,3 +4,4 @@
 ^action.yml$
 ^entrypoint.sh$
 ^.github$
+^LICENSE\.md$
